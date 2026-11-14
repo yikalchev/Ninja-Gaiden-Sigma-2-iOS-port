@@ -4,9 +4,9 @@
 
 **An unofficial native iOS port in active development**
 
-<img src="assets/ninja-gaiden-sigma-2-ios.webp" alt="Ninja Gaiden Sigma 2 concept artwork showing iPad and iPhone gameplay mockups" width="100%">
+<img src="assets/ninja-gaiden-sigma-2-sky-city-tokyo.png" alt="Ninja Gaiden Sigma 2 Sky City Tokyo promotional artwork showing iPad and iPhone scenes" width="100%">
 
-*Unofficial project · Concept artwork*
+*Unofficial project · Promotional artwork*
 
 [Releases](https://github.com/yikalchev/Ninja-Gaiden-Sigma-2-iOS-port/releases) · [Issues](https://github.com/yikalchev/Ninja-Gaiden-Sigma-2-iOS-port/issues)
 
@@ -18,7 +18,7 @@
 
 This project is a native Apple-platform port of **NINJA GAIDEN Σ 2 (Ninja Gaiden Sigma 2)**, based on the Nintendo Switch release. It uses an Apple-platform runtime and Metal graphics translation; it is not a conventional console emulator app. The project is unofficial and is not affiliated with Koei Tecmo, Team NINJA, Nintendo, or Apple.
 
-The included concept artwork is promotional illustration and is not a captured gameplay screenshot.
+The included Sky City Tokyo image is promotional illustration and is not a captured gameplay screenshot.
 
 ## Features
 
@@ -48,7 +48,7 @@ Use the latest package in [GitHub Releases](https://github.com/yikalchev/Ninja-G
 
 ## Project files and attribution
 
-This private repository keeps the port implementation and build tooling out of the published project page. It retains the project overview, concept artwork, app icon, and third-party notices to document the work and its upstream lineage. Game data, keys, shader captures, generated build folders, and IPA binaries are not committed to the repository.
+This private repository keeps the port implementation and build tooling out of the published project page. It retains the project overview, promotional artwork, app icon, and third-party notices to document the work and its upstream lineage. Game data, keys, shader captures, generated build folders, and IPA binaries are not committed to the repository.
 
 See [third-party notices](docs/THIRD_PARTY_NOTICES.md) for retained license texts. The inherited runtime is credited to nxnative and its contributors; the port does not claim that upstream engine as original work.
 
