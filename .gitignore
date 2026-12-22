@@ -1,14 +1,29 @@
-# Local system and Python files
-.DS_Store
-__pycache__/
-*.pyc
-.venv/
-# Private game inputs and credentials
+# Private development implementation and build setup
+/native-port-source/
+/build-support/*
+!/build-support/app-icon.png
 /source/*
 !/source/.gitkeep
-*.keys
-*.keys.*
-*.key
+/shader-dump/
+/rebuild-*.command
+/*_build/
+/IPAs/
+/promo/
+/output/
+/Release/
+/build/
+/dist/
+/DerivedData/
+*.ipa
+*.app/
+*.metallib
+*.air
+*.dSYM/
+*.log
+*.ctl
+*.code
+
+# Game inputs and extracted data
 *.nsp
 *.xci
 *.nsz
@@ -18,58 +33,27 @@ __pycache__/
 *.nso
 *.nro
 *.tik
-*.p12
-*.pfx
-*.mobileprovision
-.env
-.env.*
-# Local builds and captured game-derived shader data
-/IPAs/
-/build-support/shader-dump/
-/0100696014F4A000_build/*
-!/0100696014F4A000_build/profile/
-*.ipa
-*.app/
-*.metallib
-*.air
-*.dSYM/
-*.log
 RomFS/
 romfs/
 ExeFS/
 exefs/
 
-# Generated iOS project resources (includes local extracted font)
-/build-support/native-port-source/dm/ios/Gen/
-# Private game inputs and keys (for the user's local rebuild workspace only)
-/source/*
-!/source/.gitkeep
+# Credentials, provisioning and personal configuration
 *.keys
 *.keys.*
-*.nsp
-*.xci
-*.nsz
-*.xcz
-*.ncz
-*.nca
-*.nso
-*.nro
-*.tik
+*.key
+*.pem
 *.p12
 *.pfx
 *.mobileprovision
+.env
+.env.*
+*.xcuserstate
+xcuserdata/
 
-# Copyrighted/private port source, generated scripts, shader captures, and app builds
-/build-support/native-port-source/
-/build-support/shader-dump/
-/rebuild-ipa.command
-/IPAs/
-/0100696014F4A000_build/
-/source/0100696014F4A000_build/
-*.ipa
-*.app/
-*.metallib
-*.air
-*.dSYM/
-*.log
+# Local metadata and caches
 .DS_Store
+__pycache__/
+*.pyc
+.venv/
+
